@@ -1,0 +1,9 @@
+pregunta,respuesta_esperada,documento,¿respondió bien?
+¿Cuántos días de vacaciones tengo al año?,23 días laborables,vacaciones.txt,Sí
+¿Hasta cuándo puedo usar los días que me sobraron?,Hasta el 31 de marzo (máximo 5 días),vacaciones.txt,"Sí, pero formulando la pregunta de otra forma"
+¿Qué día hay que ir obligatoriamente a la oficina?,Los martes,teletrabajo.txt,Sí
+Acabo de entrar. ¿Cuántos días puedo trabajar desde casa?,1 día por semana durante 3 meses,teletrabajo.txt,"Sí, pero formulando la pregunta de otra forma"
+¿Me pagan algo por el internet de casa?,30 euros al mes,teletrabajo.txt,Sí
+¿Cuánto puedo gastar en un hotel?,110 euros por noche,gastos_y_formacion.txt,Sí
+¿Puedo pagar una certificación con el presupuesto de formación?,"Sí, hasta 800 euros al año con aprobación previa",gastos_y_formacion.txt,Sí
+¿Hay seguro médico privado?,No aparece en los documentos,ninguno,Sí
